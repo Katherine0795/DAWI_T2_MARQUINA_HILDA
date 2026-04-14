@@ -1,0 +1,5 @@
+com\example\atenciones\entities\Atencion.class
+com\example\atenciones\AtencionesApiApplication.class
+com\example\atenciones\dtos\AtencionDTO.class
+com\example\atenciones\controllers\AtencionController.class
+com\example\atenciones\repositories\AtencionRepository.class
